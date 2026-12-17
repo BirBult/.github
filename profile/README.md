@@ -38,7 +38,7 @@ Birbult — Қазақстанда әзірленіп жатқан бұлтты�
 
 
 
-https://birbult.kz
+https://www.birbult.kz
 
 
 
